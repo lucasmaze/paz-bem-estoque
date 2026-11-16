@@ -9,6 +9,9 @@ from banco import criar_banco
 # Cria a aplicação principal.
 app = Flask(__name__)
 
+# Prepara as tabelas do banco de dados.
+criar_banco()
+
 
 # Define a página inicial do sistema.
 @app.route("/")
